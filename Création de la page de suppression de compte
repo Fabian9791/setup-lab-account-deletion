@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Suppression de compte - SetUp Lab</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 30px 18px;
+      background: #101827;
+      color: #f1f5f9;
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 30px;
+      background: #1e293b;
+      border-radius: 14px;
+    }
+    h1, h2 { color: #60a5fa; }
+    a { color: #60a5fa; }
+    .contact {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 12px 20px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    footer {
+      margin-top: 35px;
+      color: #94a3b8;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>SetUp Lab</h1>
+  <h2>Suppression de votre compte</h2>
+
+  <p>
+    Vous pouvez demander la suppression définitive de votre compte
+    SetUp Lab et des données personnelles qui lui sont associées,
+    même si vous n'avez plus accès à l'application.
+  </p>
+
+  <h2>Comment demander la suppression ?</h2>
+  <p>
+    Envoyez un e-mail à notre équipe à l'adresse suivante :
+  </p>
+
+  <p>
+    <a class="contact"
+       href="mailto:setuplabappli@gmail.com?subject=Demande%20de%20suppression%20de%20compte%20SetUp%20Lab">
+      Demander la suppression de mon compte
+    </a>
+  </p>
+
+  <p>Dans votre message, indiquez :</p>
+  <ul>
+    <li>L'adresse e-mail associée à votre compte SetUp Lab.</li>
+    <li>Votre demande explicite de suppression du compte.</li>
+  </ul>
+
+  <p>
+    Nous pourrons vous demander une vérification raisonnable
+    de votre identité avant de traiter la demande.
+  </p>
+
+  <h2>Quelles données seront supprimées ?</h2>
+  <ul>
+    <li>Votre compte utilisateur et vos informations d'authentification.</li>
+    <li>Vos setups personnels enregistrés dans votre compte.</li>
+    <li>Vos sauvegardes personnelles associées au compte.</li>
+    <li>Les fichiers personnels associés à votre compte sur nos serveurs.</li>
+  </ul>
+
+  <h2>Quelles données sont conservées ?</h2>
+  <p>
+    La bibliothèque commune de SetUp Lab (jeux, catégories,
+    voitures, circuits, photos et paramètres de référence)
+    est indépendante des comptes personnels.
+    Sa suppression n'est donc pas déclenchée par la suppression
+    d'un compte utilisateur.
+  </p>
+
+  <h2>Traitement de votre demande</h2>
+  <p>
+    Après vérification de votre demande, nous procéderons à la
+    suppression du compte et des données personnelles associées.
+    Nous vous informerons par e-mail une fois le traitement effectué.
+  </p>
+
+  <h2>Contact</h2>
+  <p>
+    Pour toute question concernant vos données personnelles :
+    <a href="mailto:setuplabappli@gmail.com">
+      setuplabappli@gmail.com
+    </a>
+  </p>
+
+  <footer>
+    SetUp Lab – Demandes de suppression de compte
+  </footer>
+</main>
+</body>
+</html>
